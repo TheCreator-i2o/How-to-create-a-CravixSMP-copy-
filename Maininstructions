@@ -1,0 +1,184 @@
+# How-to-create-a-CravixSMP-copy-
+These are the beginner guide to make a CravixSMP similar server
+# How to Make a Minecraft SMP Server
+
+A beginner-friendly guide to creating a Minecraft SMP server similar to CravixSMP.
+
+## 1. Requirements
+
+- A Windows PC
+- Java compatible with your chosen Folia version
+- Minecraft server software (Folia)
+- Basic knowledge of Minecraft server commands
+
+## 2. Download the Server Software
+
+1. Download Folia from its official download source.
+2. Create a folder called `FoliaSERVERfiles`.
+3. Put the Folia server `.jar` file inside it.
+4. Create a file called `start.bat`.
+
+Add this to `start.bat`:
+
+```bat
+@echo off
+java -Xms2G -Xmx4G -jar folia-server.jar --nogui
+pause
+```
+
+Replace `folia-server.jar` with the exact name of your downloaded server file.
+
+## 3. First Server Start
+
+1. Run `start.bat`.
+2. Wait for the server to generate its files.
+3. Open `eula.txt`.
+4. Read the Minecraft EULA and change `eula=false` to `eula=true` only if you agree.
+5. Save the file.
+6. Start the server again.
+
+## 4. Configure the Server
+
+Open `server.properties`.
+
+Recommended settings:
+
+```properties
+motd=Welcome to Your SMP!
+gamemode=survival
+difficulty=normal
+max-players=20
+online-mode=true
+pvp=true
+spawn-protection=0
+```
+
+Keep authentication enabled for a public server.
+
+## 5. Install Plugins
+
+Download plugins only after checking that they support your exact Minecraft version and Folia.
+
+Useful plugin categories:
+
+| Feature | Plugin |
+|---|---|
+| Permissions and ranks | LuckPerms |
+| Player list | TAB |
+| Economy | EssentialsC |
+| Placeholders | PlaceholderAPI |
+| Scoreboard | DonutScoreboard |
+| Rank progression | zMRankups |
+| Playtime tracking | PlaytimeCommand |
+| NPCs | FancyNpcs |
+| World editing | WorldEdit |
+| World protection | WorldGuard |
+
+Put compatible plugin `.jar` files inside the `plugins` folder.
+
+Do not assume that every Paper plugin works on Folia.
+
+## 6. Create Player Ranks
+
+Use LuckPerms to create groups.
+
+Example commands:
+
+```text
+/lp creategroup Newbie
+/lp creategroup YT
+/lp creategroup Admin
+/lp creategroup Owner
+/lp creategroup Royal
+```
+
+Example prefixes:
+
+```text
+Newbie - Blue
+YT - White and Red
+Admin - Dark Red
+Owner - Rainbow
+Royal - Gold
+```
+
+Assign ranks using LuckPerms commands.
+
+## 7. Set Up the Economy
+
+Configure your economy plugin and Vault integration if required.
+
+Test the economy using:
+
+```text
+/bal
+```
+
+Make sure the scoreboard uses the correct economy placeholder supported by your installed plugins.
+
+## 8. Create a Scoreboard
+
+A scoreboard can display:
+
+- Server name
+- Player balance
+- Kills
+- Deaths
+- Playtime
+- Team
+- Ping
+
+Configure the scoreboard using your scoreboard plugin.
+
+## 9. Playtime Rewards
+
+Use zMRankups to configure playtime milestones.
+
+Example:
+
+- 1 hour: Starter reward
+- 5 hours: Extra reward
+- 10 hours: Better reward
+- 28 hours: Royal rank reward
+
+Test reward commands before making them available to everyone.
+
+## 10. Build the Spawn
+
+Create a welcoming spawn area.
+
+Recommended areas:
+
+- Main information area
+- NPC area
+- Crates area
+- Auction house
+- Player shops
+- Rules board
+- Portal or RTP area
+
+## 11. Test Your Server
+
+Before inviting players:
+
+- Test joining and leaving.
+- Test permissions.
+- Test economy commands.
+- Test rank rewards.
+- Test NPC interactions.
+- Check the console for errors.
+- Confirm every plugin works correctly on Folia.
+
+## 12. Publish Your Project on GitHub
+
+1. Create a GitHub repository.
+2. Name it something like `Minecraft-SMP-Setup-Guide`.
+3. Create a `README.md` file.
+4. Paste this guide into it.
+5. Commit your changes.
+
+**Important:** Never upload passwords, private credentials, player data, or your entire live server world to a public repository.
+
+---
+
+Made for Minecraft SMP server owners who want to build their own multiplayer survival server!
